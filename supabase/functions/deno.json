@@ -1,0 +1,5 @@
+{
+  "imports": { "stripe": "npm:stripe@20.4.1" },
+  "nodeModulesDir": "none",
+  "lock": false
+}

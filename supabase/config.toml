@@ -1,0 +1,27 @@
+project_id = "donayte"
+[functions.checkout]
+verify_jwt = false
+import_map = "./functions/deno.json"
+[functions.stripe-events]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.billing]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.payer]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.admin]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.reports]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.links]
+verify_jwt = false
+import_map = "./functions/deno.json"

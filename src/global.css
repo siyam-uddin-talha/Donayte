@@ -1,0 +1,82 @@
+@import "@fontsource-variable/plus-jakarta-sans";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-white font-sans text-gray-900 text-sm antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-sans tracking-tight font-semibold;
+  }
+  h1 {
+    @apply text-4xl sm:text-5xl;
+  }
+  h2 {
+    @apply text-3xl;
+  }
+  button,
+  input,
+  a,
+  select {
+    @apply rounded-none outline-none focus-visible:ring-1 focus-visible:ring-primary transition-colors;
+  }
+  button:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+  input:not([type="checkbox"]):not([type="radio"]),
+  select {
+    @apply w-full bg-white border border-gray-300 text-gray-900 placeholder-gray-400 focus-visible:border-primary transition-all text-sm px-3 py-2.5 disabled:bg-gray-100;
+  }
+  input[type="checkbox"] {
+    @apply accent-primary w-4 h-4;
+  }
+}
+@layer components {
+  .label {
+    @apply block text-xs font-bold uppercase mb-1.5;
+  }
+  .eyebrow {
+    @apply font-bold uppercase tracking-[.16em] text-[10px] text-gray-600;
+  }
+  .badge {
+    @apply inline-flex bg-white text-primary border border-primary/30 font-bold text-[10px] px-2 py-0.5 uppercase tracking-widest;
+  }
+  .panel {
+    @apply bg-white border border-gray-200 border-b-4 shadow-sm;
+  }
+  .error {
+    @apply text-primary bg-white border-l-2 border-primary p-3;
+  }
+}
+@layer base {
+  body {
+    overflow-wrap: anywhere;
+  }
+  input {
+    min-width: 0;
+    scroll-margin-block: 6rem;
+  }
+  input[aria-invalid="true"] {
+    @apply border-primary;
+  }
+  @media (max-width: 767px) {
+    input:not([type="checkbox"]):not([type="radio"]),
+    select {
+      font-size: 16px;
+    }
+    button,
+    a {
+      min-height: 44px;
+    }
+    h2 {
+      font-size: 1.625rem;
+      line-height: 1.2;
+    }
+  }
+}

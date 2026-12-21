@@ -1,0 +1,45 @@
+# Local credentials and client certificates. Commit only the placeholder template.
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.p12
+*.pfx
+*.pem
+.npmrc.local
+
+# npm dependencies, builds, test artifacts and caches
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+.cache/
+*.tsbuildinfo
+*.log
+playwright-report/
+test-results/
+.vercel/
+.netlify/
+
+# Supabase local runtime, linked project state and database exports
+supabase/.temp/
+supabase/.branches/
+supabase/.env*
+*.dump
+*.backup
+*.sql.gz
+backups/
+
+# Local editor settings, automation and operating system files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Client brief and private handoff material
+/Donayte Paid Trial Payment Plans.pdf
+/private-handoff/
+/CHECKLIST.md
